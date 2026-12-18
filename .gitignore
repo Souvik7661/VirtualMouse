@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Node / Vite / Electron
+node_modules/
+frontend/dist/
+frontend/dist-electron/
+*.log
+npm-debug.log*
+
+# Environment & IDE
+.env
+.env.*
+.vscode/
+.idea/

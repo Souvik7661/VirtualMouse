@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "cursor_sensitivity": 2.1,
+  "smoothing": 8,
+  "click_cooldown_ms": 550,
+  "scroll_sensitivity": 55,
+  "typing_mode": "qwerty",
+  "gesture_map": {
+    "10000": "SCROLL",
+    "11111": "PALM_OPEN",
+    "01000": "CURSOR_MOVE",
+    "01100": "LEFT_CLICK",
+    "01010": "RIGHT_CLICK",
+    "01110": "DOUBLE_CLICK",
+    "00000": "DRAG",
+    "00001": "PINKY_WAVE"
+  },
+  "voice_enabled": true,
+  "modules": {
+    "virtual_mouse": true,
+    "air_typing": false,
+    "voice_assistant": true,
+    "ml_trainer": false,
+    "smart_home": false
+  }
+}
